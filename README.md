@@ -4,7 +4,7 @@
 
 Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China
 
-**Preprint DOI** [10.5281/zenodo.25786939](https://doi.org/10.5281/zenodo.25786939) · **Software DOI** Pending / 待分配 · **Preprint Concept DOI** [10.5281/zenodo.25786938](https://doi.org/10.5281/zenodo.25786938) · **Software Concept DOI** Pending / 待分配
+**Preprint DOI** [10.5281/zenodo.25786939](https://doi.org/10.5281/zenodo.25786939) · **Software DOI** [10.5281/zenodo.25787124](https://doi.org/10.5281/zenodo.25787124) · **Preprint Concept DOI** [10.5281/zenodo.25786938](https://doi.org/10.5281/zenodo.25786938) · **Software Concept DOI** [10.5281/zenodo.25787123](https://doi.org/10.5281/zenodo.25787123)
 
 ![Graphical Abstract](assets/graphical_abstract.png)
 

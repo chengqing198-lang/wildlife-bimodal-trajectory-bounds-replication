@@ -13,10 +13,14 @@ authors:
     email: "wangchengzhi22@mails.ucas.ac.cn"
     orcid: "https://orcid.org/0009-0005-4884-3861"
 keywords: ["movement ecology", "animal telemetry", "step selection", "temporal convolution", "trajectory prediction"]
+doi: "10.5281/zenodo.25787124"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25786938"
     description: "preprint concept doi"
+  - type: doi
+    value: "10.5281/zenodo.25787123"
+    description: "software concept doi"
 preferred-citation:
   type: unpublished
   title: "Continuous movement history outperforms discrete strategy gating across aerial bats and African mammal guilds within bimodal temporal bounds"
