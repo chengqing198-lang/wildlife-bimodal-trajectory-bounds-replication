@@ -1,0 +1,16 @@
+cohort,source,dt_seconds,status,calibrated_folds,valid_temperatures,hot_choices,cool_choices
+MARA_HYENA_16S,MARA_HYENA,16,no_valid_collar_temperature,0,0,0,0
+MARA_HYENA_1MIN,MARA_HYENA,60,no_valid_collar_temperature,0,0,0,0
+MARA_HYENA_5MIN,MARA_HYENA,300,no_valid_collar_temperature,0,0,0,0
+MARA_HYENA_15MIN,MARA_HYENA,900,no_valid_collar_temperature,0,0,0,0
+MARA_HYENA_30MIN,MARA_HYENA,1800,no_valid_collar_temperature,0,0,0,0
+MARA_HYENA_1H,MARA_HYENA,3600,no_valid_collar_temperature,0,0,0,0
+MPALA_BABOON_16S,MPALA_BABOON,16,no_valid_collar_temperature,0,0,0,0
+MPALA_BABOON_1MIN,MPALA_BABOON,60,no_valid_collar_temperature,0,0,0,0
+MPALA_BABOON_5MIN,MPALA_BABOON,300,no_valid_collar_temperature,0,0,0,0
+MPALA_BABOON_15MIN,MPALA_BABOON,900,no_valid_collar_temperature,0,0,0,0
+MPALA_BABOON_30MIN,MPALA_BABOON,1800,no_valid_collar_temperature,0,0,0,0
+MPALA_BABOON_1H,MPALA_BABOON,3600,no_valid_collar_temperature,0,0,0,0
+KENYA_HYENA_5MIN,KENYA_HYENA,300,no_valid_collar_temperature,0,0,0,0
+GNP_KUDU_3MIN,GNP_KUDU,180,no_valid_collar_temperature,0,0,0,0
+GNP_BUSHBUCK_3MIN,GNP_BUSHBUCK,180,no_valid_collar_temperature,0,0,0,0

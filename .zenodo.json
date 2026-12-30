@@ -1,0 +1,36 @@
+{
+  "title": "Continuous movement history outperforms discrete strategy gating across aerial bats and African mammal guilds within bimodal temporal bounds",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-30",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China",
+      "orcid": "0009-0005-4884-3861"
+    }
+  ],
+  "description": "Replication of leave-animal-out comparisons across Hula Valley fruit bats and five African mammal guilds. Code and tests are MIT licensed. Original derived tables, figures and preprint are CC BY 4.0. No raw tracks. Correspondence wangchengzhi22@mails.ucas.ac.cn.",
+  "keywords": [
+    "movement ecology",
+    "animal telemetry",
+    "step selection",
+    "temporal convolution",
+    "trajectory prediction"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24885472",
+      "scheme": "doi",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/chengqing198-lang/wildlife-bimodal-trajectory-bounds-replication",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+numpy==2.4.5
+pandas==3.0.3
+Pillow==13.0.0
+PyMuPDF==2.2
+matplotlib==3.10.9

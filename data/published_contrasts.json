@@ -1,0 +1,199 @@
+{
+  "Table1": [
+    [
+      "Eight-system switching screen (7 non-Hula cohorts) [36–41]",
+      "281",
+      "633,974 explicitly enumerated steps + 675 nights",
+      "−0.006531 to +0.002917 (0/7 valid)",
+      "Not applicable (switching screen)",
+      "Not applicable",
+      "Wulst +96.5% rotation artifact (−0.000152 with loft goal); 55 scored savanna elephants across 3 reserves, 0.197% headroom in the 247-animal multispecies joint horizon regret screen"
+    ],
+    [
+      "Hula Valley fruit bats (all ±1.0 s matched) [1, 35]",
+      "132",
+      "4,623,586",
+      "+6.93 × 10⁻⁹ (deep gate vs dense habit, unmatched)",
+      "+0.102970 [+0.097858, +0.107936]",
+      "+0.333598 (unmatched pool; +0.280692 matched TCN vs unmatched gate)",
+      "Habit led at 108,966/108,966 origins; cell rotation cost +0.321084 nats (132/132 bats)"
+    ],
+    [
+      "Hula Valley fruit bats (16 s uniform stratum) [35]",
+      "132",
+      "2,514,331",
+      "+0.000227 (static mixture vs habit)",
+      "+0.092907 [+0.084680, +0.100518]",
+      "—",
+      "Transformer − 1D-TCN = −0.000305 [−0.004956, +0.004318]"
+    ],
+    [
+      "African carnivores (3 native cohorts: 16 s, 5 m, 20 m) [4, 43, 45]",
+      "37",
+      "21,810",
+      "Lost to 1D-TCN in 3/3 cohorts",
+      "+0.066927 (16 s), +0.013406 (5 m), −0.006919 (20 m)",
+      "+0.036136 to +0.094340",
+      "Sub-minute pursuit persistence fades in 5–20 min dead zone"
+    ],
+    [
+      "African collective primates (2 native cohorts: 16 s, 15 m) [3, 46]",
+      "32",
+      "16,042",
+      "Lost to 1D-TCN in 2/2 cohorts",
+      "+0.012193 (16 s), +0.003506 (15 m); +0.245834 at 1 h",
+      "+0.048843 (16 s), +0.089918 (15 m)",
+      "Active travel amplifies 16 s–1 min lift 3.92×–9.40×; 30 m–1 h closes cliff loops"
+    ],
+    [
+      "African megaherbivores (3 native cohorts: 15 m, 20 m, 30 m) [30, 47, 48]",
+      "35",
+      "42,000",
+      "Lost to 1D-TCN in 3/3 cohorts",
+      "+0.006893 to +0.028019 (+0.021831 at 3 h)",
+      "+0.063104 to +0.142169",
+      "Multi-hour waterhole shuttles (>4-step clamp +0.0455 to +0.0592 nats)"
+    ],
+    [
+      "African woodland browsers (5 native cohorts: 3 m, 30 m, 1 h) [48]",
+      "190 (171 distinct)",
+      "82,650",
+      "Lost to 1D-TCN in 5/5 cohorts",
+      "+0.004083 to +0.006977 (−0.002365 on 30 m nyala)",
+      "+0.021215 to +0.069733",
+      "73.8%–91.5% non-transit browsing (83.6%–91.5% at 3 m) dilutes pooled gain"
+    ],
+    [
+      "African migratory grazers (3 native cohorts: 1 h) [49–51]",
+      "49",
+      "27,961",
+      "Lost to 1D-TCN in 3/3 cohorts",
+      "−0.011369 to +0.011784",
+      "+0.021266 to +0.092009",
+      "Coarse 1 h open-savanna grazing lacks sleeping-cliff loop closure"
+    ],
+    [
+      "All primary African mammal strata (32 strata, 166 primary folds)",
+      "358",
+      "364,610",
+      "Lost in 16/16 native cohorts",
+      "+0.006975 [+0.004303, +0.009697]",
+      "+0.048584 (+36.88% info)",
+      "0.2341% oracle regret (0.0643% <5 min); 0/169 CPU folds drifted including auxiliaries"
+    ]
+  ],
+  "Table2": [
+    [
+      0.021596,
+      0.021963,
+      0.000367,
+      0.214665,
+      0.129877
+    ],
+    [
+      0.028148,
+      0.023675,
+      -0.004473,
+      0.241669,
+      0.067222
+    ],
+    [
+      0.020446,
+      0.019894,
+      -0.000551,
+      0.142809,
+      0.025091
+    ],
+    [
+      -0.005655,
+      0.003853,
+      0.009508,
+      0.055993,
+      0.003312
+    ],
+    [
+      0.01328,
+      0.003658,
+      -0.009622,
+      0.058069,
+      0.001055
+    ],
+    [
+      -0.006044,
+      -0.006286,
+      -0.000242,
+      0.044564,
+      -0.000566
+    ],
+    [
+      0.034231,
+      0.037563,
+      0.003333,
+      0.122427,
+      0.082397
+    ],
+    [
+      0.028827,
+      0.036219,
+      0.007392,
+      0.169603,
+      0.066777
+    ],
+    [
+      0.026277,
+      0.035295,
+      0.009018,
+      0.199047,
+      0.035928
+    ],
+    [
+      0.059932,
+      0.060733,
+      0.000802,
+      0.198654,
+      0.082175
+    ],
+    [
+      0.068804,
+      0.01682,
+      -0.051983,
+      0.176304,
+      0.103378
+    ],
+    [
+      0.024388,
+      0.006429,
+      -0.017959,
+      0.153283,
+      0.053478
+    ],
+    [
+      0.015714,
+      0.014124,
+      -0.00159,
+      0.152521,
+      0.043289
+    ],
+    [
+      0.030511,
+      0.034272,
+      0.003761,
+      0.140083,
+      0.103612
+    ],
+    [
+      0.041601,
+      0.039814,
+      -0.001787,
+      0.113469,
+      0.134511
+    ],
+    [
+      0.026804,
+      0.023202,
+      -0.003602,
+      0.145544,
+      0.062102
+    ]
+  ]
+}

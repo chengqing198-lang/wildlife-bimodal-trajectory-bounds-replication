@@ -1,0 +1,5 @@
+name,estimate,p_value
+label_flip_decision_hash_mismatch,0.0,1.0
+past_swap_A_minus_past_swap_B_symmetry_null,9.16623433640589e-05,0.8657992830302177
+coarse_1h_encamped_aligned_minus_rotated_null,0.04269894653046113,5.856209565003499e-11
+GNP_elephant_3h_aligned_minus_rotated_null,0.033209148791653216,1.5302676649618382e-09

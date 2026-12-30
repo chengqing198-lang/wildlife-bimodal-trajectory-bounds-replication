@@ -1,0 +1,66 @@
+{
+  "ETOSHA_ELEPHANT": [
+    "ETOSHA_ELEPHANT|LA1",
+    "ETOSHA_ELEPHANT|LA11",
+    "ETOSHA_ELEPHANT|LA12",
+    "ETOSHA_ELEPHANT|LA13",
+    "ETOSHA_ELEPHANT|LA14",
+    "ETOSHA_ELEPHANT|LA15",
+    "ETOSHA_ELEPHANT|LA2",
+    "ETOSHA_ELEPHANT|LA26",
+    "ETOSHA_ELEPHANT|LA27",
+    "ETOSHA_ELEPHANT|LA3",
+    "ETOSHA_ELEPHANT|LA4",
+    "ETOSHA_ELEPHANT|LA5",
+    "ETOSHA_ELEPHANT|LA6",
+    "ETOSHA_ELEPHANT|LA7",
+    "ETOSHA_ELEPHANT|LA8"
+  ],
+  "GNP_ELEPHANT": [
+    "GNP_ELEPHANT|gorongosa_pmc13071350_v1:animal:3e03e7c2477576c089c4",
+    "GNP_ELEPHANT|gorongosa_pmc13071350_v1:animal:89eafa5220d59f802d6d",
+    "GNP_ELEPHANT|gorongosa_pmc13071350_v1:animal:9ddf5630ed9555a90f15",
+    "GNP_ELEPHANT|gorongosa_pmc13071350_v1:animal:a5d99fecebb97d6653ec",
+    "GNP_ELEPHANT|gorongosa_pmc13071350_v1:animal:ac68553ceacbe14814c4",
+    "GNP_ELEPHANT|gorongosa_pmc13071350_v1:animal:f79923431a3a19a58f85"
+  ],
+  "GNP_KUDU": [
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:3aed1ac024187e83028f",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:47f7c8eb6a78f1ca9050",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:626c2ee8e0f98095bb51",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:90876d7354180ee7a3c8",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:960e003cb37ae7b5eac9",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:9ebf676fd8151b7c13a2",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:c78e947c640205fede4b",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:d355d337be51dc4637ef",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:e78b2d07ffd57780a3fb",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:fdae584623b949cec070",
+    "GNP_KUDU|gorongosa_pmc13071350_v1:animal:fe051212d0f0ef4683ee"
+  ],
+  "MARA_HYENA": [
+    "MARA_HYENA|352a",
+    "MARA_HYENA|352b",
+    "MARA_HYENA|354a",
+    "MARA_HYENA|360a",
+    "MARA_HYENA|366a"
+  ],
+  "MPALA_BABOON": [
+    "MPALA_BABOON|1",
+    "MPALA_BABOON|10",
+    "MPALA_BABOON|11",
+    "MPALA_BABOON|15",
+    "MPALA_BABOON|2",
+    "MPALA_BABOON|20",
+    "MPALA_BABOON|21",
+    "MPALA_BABOON|24",
+    "MPALA_BABOON|25",
+    "MPALA_BABOON|3",
+    "MPALA_BABOON|31",
+    "MPALA_BABOON|38",
+    "MPALA_BABOON|4",
+    "MPALA_BABOON|5",
+    "MPALA_BABOON|6",
+    "MPALA_BABOON|7",
+    "MPALA_BABOON|9"
+  ]
+}
