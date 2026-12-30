@@ -12,7 +12,7 @@
       "orcid": "0009-0005-4884-3861"
     }
   ],
-  "description": "Replication of leave-animal-out comparisons across Hula Valley fruit bats and five African mammal guilds. Code and tests are MIT licensed. Original derived tables, figures and preprint are CC BY 4.0. No raw tracks. Correspondence wangchengzhi22@mails.ucas.ac.cn.",
+  "description": "Replication of leave-animal-out comparisons across Hula Valley fruit bats and five African mammal guilds. Code and tests are MIT licensed. Original derived tables, figures and preprint are CC BY 4.0. No raw tracks. Correspondence wangchengzhi22@mails.ucas.ac.cn. Preprint DOI https://doi.org/10.5281/zenodo.25786939. Preprint Concept DOI https://doi.org/10.5281/zenodo.25786938.",
   "keywords": [
     "movement ecology",
     "animal telemetry",
@@ -31,6 +31,12 @@
       "identifier": "https://github.com/chengqing198-lang/wildlife-bimodal-trajectory-bounds-replication",
       "scheme": "url",
       "relation": "isIdenticalTo"
+    },
+    {
+      "identifier": "10.5281/zenodo.25786939",
+      "scheme": "doi",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
     }
   ]
 }

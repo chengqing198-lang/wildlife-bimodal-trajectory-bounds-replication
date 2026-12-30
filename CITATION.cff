@@ -13,3 +13,18 @@ authors:
     email: "wangchengzhi22@mails.ucas.ac.cn"
     orcid: "https://orcid.org/0009-0005-4884-3861"
 keywords: ["movement ecology", "animal telemetry", "step selection", "temporal convolution", "trajectory prediction"]
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25786938"
+    description: "preprint concept doi"
+preferred-citation:
+  type: unpublished
+  title: "Continuous movement history outperforms discrete strategy gating across aerial bats and African mammal guilds within bimodal temporal bounds"
+  year: 2026
+  doi: "10.5281/zenodo.25786939"
+  authors:
+    - family-names: Wang
+      given-names: Chenchen
+      affiliation: "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+      email: "wangchengzhi22@mails.ucas.ac.cn"
+      orcid: "https://orcid.org/0009-0005-4884-3861"
